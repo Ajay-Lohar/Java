@@ -1,6 +1,5 @@
 package variable;
 
-
 public class Demo01 {
 
     int a =10; //Instance Variable

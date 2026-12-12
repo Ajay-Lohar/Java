@@ -12,7 +12,7 @@ public class Demo1 {
 //        System.out.println(A[4 -1]);//45
 //        System.out.println(A[5]);//ArrayIndexOutOfBoundsException
 
- // Print the all elements in array
+// Print the all elements in array
         for (int index =0; index <5; index++) {
             System.out.println(" "+ A[index]);
         }
